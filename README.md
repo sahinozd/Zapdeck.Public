@@ -1,5 +1,7 @@
 # Zaptuner
 
+[![Ko-fi](https://img.shields.io/badge/Support%20me%20on-Ko--fi-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/sahinozd)
+
 <img src="images/banner.png" alt="Zaptuner" width="320">
 
 **Live TV, guide, catch-up, movies, series and recording on Android TV, made for a remote.**
@@ -25,5 +27,9 @@ Choose **Try the demo** on the first screen. It shows how everything works, with
 ## Privacy
 
 No ads, no account, no tracking. Your login stays on your TV box and is only sent to your own provider. See the [privacy policy](PRIVACY.md).
+
+## ☕ Support
+
+If you find Zaptuner useful, consider [buying me a coffee](https://ko-fi.com/sahinozd). It helps keep the project maintained.
 
 © 2026 Sahin Ozdemir. All rights reserved.
