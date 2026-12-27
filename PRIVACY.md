@@ -1,6 +1,6 @@
 # Privacy Policy
 
-MyIpTv is a free app by Sahin Ozdemir. This policy explains what it stores and sends.
+Zapdeck is a free app by Sahin Ozdemir. This policy explains what it stores and sends.
 
 ## On Your Device
 
@@ -30,5 +30,5 @@ Changes to this policy are published in this file. Last updated: 27 December 202
 
 ## Questions
 
-Open an issue at [github.com/sahinozd/MyIpTv.Public](https://github.com/sahinozd/MyIpTv.Public/issues). It is public: leave out your provider, user
+Open an issue at [github.com/sahinozd/Zapdeck.Public](https://github.com/sahinozd/Zapdeck.Public/issues). It is public: leave out your provider, user
 name and password.
