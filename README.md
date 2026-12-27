@@ -13,6 +13,8 @@ Zaptuner is a player for your own IPTV subscription (Xtream Codes) or M3U playli
 
 ## Help
 
+The [user guide](USER_GUIDE.md) explains the remote, the TV guide, recording and moving to a new TV box.
+
 [Open an issue](https://github.com/sahinozd/Zaptuner.Public/issues/new/choose) for a problem, a question or an idea. Issues are public: never write the
 address, user name or password of your provider in them, and hide them in pictures.
 
