@@ -1,19 +1,19 @@
-# Zapdeck
+# Zaptuner
 
-<img src="images/banner.png" alt="Zapdeck" width="320">
+<img src="images/banner.png" alt="Zaptuner" width="320">
 
 **Live TV, guide, catch-up, movies, series and recording on Android TV, made for a remote.**
 
-Zapdeck is a player for your own IPTV subscription (Xtream Codes) or M3U playlist. It is on its way to Google Play. This page is for help and the
+Zaptuner is a player for your own IPTV subscription (Xtream Codes) or M3U playlist. It is on its way to Google Play. This page is for help and the
 [privacy policy](PRIVACY.md); the source code isn't public.
 
 > [!IMPORTANT]
-> Zapdeck is only a player. It contains no channels, streams, playlists or subscriptions, and none can be asked for here.
+> Zaptuner is only a player. It contains no channels, streams, playlists or subscriptions, and none can be asked for here.
 > Use it only with content you have the right to watch.
 
 ## Help
 
-[Open an issue](https://github.com/sahinozd/Zapdeck.Public/issues/new/choose) for a problem, a question or an idea. Issues are public: never write the
+[Open an issue](https://github.com/sahinozd/Zaptuner.Public/issues/new/choose) for a problem, a question or an idea. Issues are public: never write the
 address, user name or password of your provider in them, and hide them in pictures.
 
 ## No Provider Yet?
