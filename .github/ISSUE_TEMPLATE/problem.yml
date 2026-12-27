@@ -1,0 +1,29 @@
+name: Problem or question
+description: Something doesn't work, or you want to know how
+body:
+  - type: markdown
+    attributes:
+      value: "**This is public.** Leave out the address, user name and password of your provider."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens, and what did you expect?
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: TV box or TV, and Android version
+      placeholder: For example a Google TV Streamer with Android 14
+  - type: input
+    id: version
+    attributes:
+      label: Version of the app
+      description: At the bottom of Settings
+  - type: checkboxes
+    id: safe
+    attributes:
+      label: Before you send it
+      options:
+        - label: There is no provider address, user name or password in this text or its pictures.
+          required: true
